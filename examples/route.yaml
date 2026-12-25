@@ -1,0 +1,16 @@
+# Example: Traccar Route Resource
+apiVersion: provider-traccar.crossplane.io/v1alpha1
+kind: TraccarRoute
+metadata:
+  name: main-route
+spec:
+  forProvider:
+    name: main-route
+    devices:
+      - 1
+      - 2
+      - 3
+    color: "#00ff00"
+    active: true
+    serverRef:
+      name: main-server

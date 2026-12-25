@@ -1,0 +1,12 @@
+# Example: Traccar Server Resource
+apiVersion: provider-traccar.crossplane.io/v1alpha1
+kind: TraccarServer
+metadata:
+  name: main-server
+spec:
+  forProvider:
+    name: main-server
+    host: traccar.example.com
+    port: 8080
+    apiKey: "your-api-key"
+    active: true

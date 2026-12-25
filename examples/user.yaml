@@ -1,0 +1,13 @@
+# Example: Traccar User Resource
+apiVersion: provider-traccar.crossplane.io/v1alpha1
+kind: TraccarUser
+metadata:
+  name: admin-user
+spec:
+  forProvider:
+    name: admin-user
+    username: "admin"
+    role: "admin"
+    active: true
+    serverRef:
+      name: main-server

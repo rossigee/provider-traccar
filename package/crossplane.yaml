@@ -1,0 +1,15 @@
+apiVersion: meta.pkg.crossplane.io/v1
+kind: Provider
+metadata:
+  name: provider-traccar
+  annotations:
+    meta.crossplane.io/maintainer: "rossigee/crossplane-providers"
+    meta.crossplane.io/source: "github.com/rossigee/crossplane-providers"
+    meta.crossplane.io/repository: "https://github.com/rossigee/crossplane-providers"
+spec:
+  package:
+    packageName: crossplane-contrib/provider-traccar
+    serviceAccountName: crossplane-provider-traccar
+  controller:
+    serviceAccountName: crossplane-provider-traccar
+    serviceAccountRoleName: crossplane-provider-traccar

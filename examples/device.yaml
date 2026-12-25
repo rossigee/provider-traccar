@@ -1,0 +1,13 @@
+# Example: Traccar Device Resource
+apiVersion: provider-traccar.crossplane.io/v1alpha1
+kind: TraccarDevice
+metadata:
+  name: vehicle-001
+spec:
+  forProvider:
+    name: vehicle-001
+    deviceid: "TRK123456789"
+    model: "Garmin GT20"
+    active: true
+    serverRef:
+      name: main-server
