@@ -69,6 +69,7 @@ func main() {
 		Port:                   9443,
 		HealthProbeBindAddress: probeAddr,
 		LeaderElection:         enableLeaderElection,
+		CertDir:                 os.Getenv("WEBHOOK_TLS_CERT_DIR"),
 		LeaderElectionID:       "8f6e24e8.crossplane.io",
 		MetricsServerOptions: metricsserver.Options{
 			BindAddress: metricsAddr,
